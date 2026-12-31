@@ -4,6 +4,8 @@ Python-xarray and dask-aware tools for analyzing Parallel Ocean Program version 
 
 These functions and scripts are based off code I have developed over the past ~5 years for my research in ocean and atmospheric physics, climate dynamics, and numerical climate prediction. 
 
+~~ Currently being reworked ~~
+
 ## Features
 
  - grid initialization and metrics for the native POP2 high-resolution (tx0p1v3) and low-resolution (gx1v6/7) grids, both in xarray and in xgcm
@@ -18,19 +20,13 @@ Requires Python 3.11 or newer.
 
 ```bash
 git clone https://github.com/tprochko/pop2-diagnostics.git
-cd earth-system-py
+cd pop2_diagnostics
 pip install -e .
 ```
 
 ## Usage
 
-## Development
-
-```bash
-pip install -e ".[dev]"
-pytest
-ruff check .
-```
+Coming soon. Reworking currently. - 2026-12-31
 
 ## Author
 
