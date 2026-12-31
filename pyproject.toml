@@ -3,18 +3,20 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "glade_io"
+name = "pop2-diagnostics"
 version = "0.1.0"
 authors = [
   { name="Travis Prochko", email="travpro18@outlook.com" },
 ]
-description = "Helper functions for parsing MESACLIP model output on NCAR GLADE filesystem"
+description = "Python and xarray-based tools for analyzing Parallel Ocean Program version 2 (POP2) model output."
 dependencies = [
     "numpy",
     "xarray",
     "dask",
     "netCDF4",
     "cftime",
+    "xgcm",
+    "xesmf",
 ]
 
 [tool.setuptools.packages.find]

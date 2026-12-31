@@ -58,6 +58,18 @@ def _preprocessor_month_1(ds0,keepvars,isel,sel,drop_cell,shift_time):
     --- Output ---
         None, internal to xr.open_dataset() function.
     """
+    # Not all file time coordinates were saved in the start-of-next-month format.
+    # This step checks if we need to shift, or if the time coordinate starts at 1.    
+    if shift_time == 'auto':
+ 
+        if ds0.time.to_index()[0].month == 2:
+            ds0 = time_set_midmonth(ds0, 'time')
+        # else:
+        #     # Vectorized day shifting using pandas instead of xr.where
+        #     times = ds0.time.to_index()
+        #     new_times = [t if t.month == 2 else t + pd.Timedelta(days=14) for t in times]
+        #     ds0 = ds0.assign_coords(time=new_times)
+    
     if 'z_t' in ds0.data_vars:
         ds0['z_t'] = ds0.data_vars['z_t']
         ds0.z_t.attrs = {}              
@@ -77,18 +89,6 @@ def _preprocessor_month_1(ds0,keepvars,isel,sel,drop_cell,shift_time):
 
     if shift_time == True:
         ds0 = time_set_midmonth(ds0,'time')
-
-    # Not all file time coordinates were saved in the start-of-next-month format.
-    # This step checks if we need to shift, or if the time coordinate starts at 1.    
-    if shift_time == 'auto':
- 
-        if ds0.time.to_index()[0].month == 2:
-            ds0 = time_set_midmonth(ds0, 'time')
-        else:
-            # Vectorized day shifting using pandas instead of xr.where
-            times = ds0.time.to_index()
-            new_times = [t if t.month == 2 else t + pd.Timedelta(days=14) for t in times]
-            ds0 = ds0.assign_coords(time=new_times)
 
     
     return ds0
