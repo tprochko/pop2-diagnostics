@@ -1,6 +1,6 @@
 # pop2-diagnostics
 
-Python and xarray-based tools for analyzing Parallel Ocean Program version 2 (POP2) model output. Primarily adapted for use on the NSF National Center for Atmospheric Research (NCAR) glade filesystem, using either derecho or casper HPC clusters. 
+Python-xarray and dask-aware tools for analyzing Parallel Ocean Program version 2 (POP2) model output. Primarily adapted for use on the NSF National Center for Atmospheric Research (NCAR) glade filesystem, using either derecho or casper HPC clusters. 
 
 These functions and scripts are based off code I have developed over the past ~5 years for my research in ocean and atmospheric physics, climate dynamics, and numerical climate prediction. 
 
