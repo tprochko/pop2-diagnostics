@@ -8,11 +8,11 @@ These functions and scripts are based off code I have developed over the past ~5
 
 ## Features
 
- - grid initialization and metrics for the native POP2 high-resolution (tx0p1v3) and low-resolution (gx1v6/7) grids, both in xarray and in xgcm
- - bilinear and conservative remapping from the native curvilinear grid to a regular lat-lon grid using xesmf
- - native grid calculation of meridional overturning streamfunction and meridional ocean heat transport
- - native calculation of ocean heat budget both in xarray and in xgcm
- - convenient I/O tools for accessing the model output scattered across the glade filesystem
+ - (soon) grid initialization and metrics for the native POP2 high-resolution (tx0p1v3) and low-resolution (gx1v6/7) grids, both in xarray and in xgcm
+ - (soon) bilinear and conservative remapping from the native curvilinear grid to a regular lat-lon grid using xesmf
+ - (soon) native grid calculation of meridional overturning streamfunction and meridional ocean heat transport
+ - (soon) native calculation of ocean heat budget both in xarray and in xgcm
+ - convenient I/O tools for accessing MESACLIP model output scattered across the glade filesystem
 
 ## Installation
 
